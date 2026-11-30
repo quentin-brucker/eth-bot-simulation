@@ -2,14 +2,14 @@
 
 Solana, avec le filtre de fond 100 jours.
 
-Mis à jour le **29 nov. 2026 à 21 h 10** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **30 nov. 2026 à 7 h 12** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 198,12 $ (−0,9 %) |
-| Prix SOL/CAD | 101,57 $ |
+| Si tu avais acheté et gardé | 197,63 $ (−1,2 %) |
+| Prix SOL/CAD | 101,32 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
@@ -36,6 +36,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 30 nov. 7 h 12 | 101,32 $ | Hors position | 200,00 $ |
 | 29 nov. 21 h 10 | 101,57 $ | Hors position | 200,00 $ |
 | 29 nov. 15 h 23 | 102,81 $ | Hors position | 200,00 $ |
 | 29 nov. 6 h 48 | 100,27 $ | Hors position | 200,00 $ |
@@ -43,7 +44,6 @@ Aucune transaction pour l'instant.
 | 28 nov. 16 h 40 | 100,27 $ | Hors position | 200,00 $ |
 | 28 nov. 9 h 04 | 100,23 $ | Hors position | 200,00 $ |
 | 27 nov. 23 h 55 | 102,05 $ | Hors position | 200,00 $ |
-| 27 nov. 18 h 23 | 101,51 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
