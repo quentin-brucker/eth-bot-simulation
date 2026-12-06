@@ -2,20 +2,20 @@
 
 Solana, avec le filtre de fond 100 jours.
 
-Mis à jour le **5 déc. 2026 à 13 h 54** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **5 déc. 2026 à 19 h 54** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 156,67 $ (−21,7 %) |
-| Prix SOL/CAD | 80,32 $ |
+| Si tu avais acheté et gardé | 159,70 $ (−20,2 %) |
+| Prix SOL/CAD | 81,87 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
 
-- Moyenne 10 jours : **99 $** · Moyenne 30 jours : **106 $** (la moyenne courte est 6,3 % en dessous de la longue)
-- Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**137 $**). En ce moment, il est **en dessous**.
+- Moyenne 10 jours : **97 $** · Moyenne 30 jours : **104 $** (la moyenne courte est 6,9 % en dessous de la longue)
+- Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**136 $**). En ce moment, il est **en dessous**.
 - Un signal d'achat dès ce soir est **impossible** : il faudra plusieurs jours de hausse pour que la moyenne 10 jours remonte au-dessus de la moyenne 30 jours et que le prix repasse au-dessus de sa moyenne 100 jours.
 
 Les moyennes ne changent qu'une fois par jour, à la clôture de la bougie quotidienne. Entre-temps, seul le prix bouge.
@@ -36,6 +36,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 5 déc. 19 h 54 | 81,87 $ | Hors position | 200,00 $ |
 | 5 déc. 13 h 54 | 80,32 $ | Hors position | 200,00 $ |
 | 5 déc. 5 h 31 | 79,80 $ | Hors position | 200,00 $ |
 | 4 déc. 20 h 43 | 78,40 $ | Hors position | 200,00 $ |
@@ -43,7 +44,6 @@ Aucune transaction pour l'instant.
 | 4 déc. 4 h 54 | 95,03 $ | Hors position | 200,00 $ |
 | 3 déc. 13 h 45 | 96,23 $ | Hors position | 200,00 $ |
 | 2 déc. 11 h 43 | 102,44 $ | Hors position | 200,00 $ |
-| 1 déc. 15 h 51 | 105,10 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
