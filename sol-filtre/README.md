@@ -2,19 +2,19 @@
 
 Solana, avec le filtre de fond 100 jours.
 
-Mis à jour le **6 déc. 2026 à 12 h 48** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **6 déc. 2026 à 19 h 05** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 172,76 $ (−13,6 %) |
-| Prix SOL/CAD | 88,57 $ |
+| Si tu avais acheté et gardé | 169,02 $ (−15,5 %) |
+| Prix SOL/CAD | 86,65 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
 
-- Moyenne 10 jours : **97 $** · Moyenne 30 jours : **104 $** (la moyenne courte est 6,9 % en dessous de la longue)
+- Moyenne 10 jours : **96 $** · Moyenne 30 jours : **103 $** (la moyenne courte est 7,0 % en dessous de la longue)
 - Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**136 $**). En ce moment, il est **en dessous**.
 - Un signal d'achat dès ce soir est **impossible** : il faudra plusieurs jours de hausse pour que la moyenne 10 jours remonte au-dessus de la moyenne 30 jours et que le prix repasse au-dessus de sa moyenne 100 jours.
 
@@ -36,6 +36,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 6 déc. 19 h 05 | 86,65 $ | Hors position | 200,00 $ |
 | 6 déc. 12 h 48 | 88,57 $ | Hors position | 200,00 $ |
 | 6 déc. 3 h 44 | 84,28 $ | Hors position | 200,00 $ |
 | 5 déc. 19 h 54 | 81,87 $ | Hors position | 200,00 $ |
@@ -43,7 +44,6 @@ Aucune transaction pour l'instant.
 | 5 déc. 5 h 31 | 79,80 $ | Hors position | 200,00 $ |
 | 4 déc. 20 h 43 | 78,40 $ | Hors position | 200,00 $ |
 | 4 déc. 13 h 56 | 88,82 $ | Hors position | 200,00 $ |
-| 4 déc. 4 h 54 | 95,03 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
