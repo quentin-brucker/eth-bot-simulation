@@ -2,20 +2,20 @@
 
 Même stratégie, mais le bot n'achète que si le prix est aussi au-dessus de sa moyenne 100 jours.
 
-Mis à jour le **11 déc. 2026 à 12 h 58** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **12 déc. 2026 à 4 h 23** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 159,50 $ (−20,2 %) |
-| Prix ETH/CAD | 2 079,99 $ |
+| Si tu avais acheté et gardé | 161,70 $ (−19,1 %) |
+| Prix ETH/CAD | 2 108,69 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
 
-- Moyenne 10 jours : **2 132 $** · Moyenne 30 jours : **2 365 $** (la moyenne courte est 9,8 % en dessous de la longue)
-- Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**3 143 $**). En ce moment, il est **en dessous**.
+- Moyenne 10 jours : **2 103 $** · Moyenne 30 jours : **2 337 $** (la moyenne courte est 10,0 % en dessous de la longue)
+- Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**3 130 $**). En ce moment, il est **en dessous**.
 - Un signal d'achat dès ce soir est **impossible** : il faudra plusieurs jours de hausse pour que la moyenne 10 jours remonte au-dessus de la moyenne 30 jours et que le prix repasse au-dessus de sa moyenne 100 jours.
 
 Les moyennes ne changent qu'une fois par jour, à la clôture de la bougie quotidienne. Entre-temps, seul le prix bouge.
@@ -36,6 +36,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 12 déc. 4 h 23 | 2 108,69 $ | Hors position | 200,00 $ |
 | 11 déc. 12 h 58 | 2 079,99 $ | Hors position | 200,00 $ |
 | 10 déc. 20 h 56 | 2 088,27 $ | Hors position | 200,00 $ |
 | 10 déc. 3 h 12 | 2 120,59 $ | Hors position | 200,00 $ |
@@ -43,7 +44,6 @@ Aucune transaction pour l'instant.
 | 8 déc. 23 h 41 | 2 020,76 $ | Hors position | 200,00 $ |
 | 8 déc. 14 h 44 | 2 050,49 $ | Hors position | 200,00 $ |
 | 8 déc. 2 h 34 | 2 050,14 $ | Hors position | 200,00 $ |
-| 7 déc. 16 h 43 | 2 068,90 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
