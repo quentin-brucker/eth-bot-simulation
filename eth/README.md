@@ -2,14 +2,14 @@
 
 La stratégie de départ : croisement des moyennes 10 et 30 jours.
 
-Mis à jour le **14 déc. 2026 à 0 h 34** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **14 déc. 2026 à 18 h 18** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 163,40 $ (−18,3 %) |
-| Prix ETH/CAD | 2 119,09 $ |
+| Si tu avais acheté et gardé | 153,25 $ (−23,4 %) |
+| Prix ETH/CAD | 1 987,56 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
@@ -35,6 +35,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 14 déc. 18 h 18 | 1 987,56 $ | Hors position | 200,00 $ |
 | 14 déc. 0 h 34 | 2 119,09 $ | Hors position | 200,00 $ |
 | 13 déc. 9 h 57 | 2 131,58 $ | Hors position | 200,00 $ |
 | 12 déc. 20 h 29 | 2 108,26 $ | Hors position | 200,00 $ |
@@ -42,7 +43,6 @@ Aucune transaction pour l'instant.
 | 11 déc. 12 h 58 | 2 079,99 $ | Hors position | 200,00 $ |
 | 10 déc. 20 h 56 | 2 088,27 $ | Hors position | 200,00 $ |
 | 10 déc. 3 h 12 | 2 120,59 $ | Hors position | 200,00 $ |
-| 9 déc. 13 h 48 | 2 158,49 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
