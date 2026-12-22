@@ -2,19 +2,19 @@
 
 Solana, avec le filtre de fond 100 jours.
 
-Mis à jour le **21 déc. 2026 à 17 h 57** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **21 déc. 2026 à 22 h 49** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | ⚪ **Hors position** (en attente d'un signal d'achat) |
 | Valeur du bot | **200,00 $** (+0,0 % depuis le départ) |
-| Si tu avais acheté et gardé | 162,78 $ (−18,6 %) |
-| Prix SOL/CAD | 83,45 $ |
+| Si tu avais acheté et gardé | 162,70 $ (−18,7 %) |
+| Prix SOL/CAD | 83,41 $ |
 | Transactions | 0 · frais payés : 0,00 $ |
 
 ## Prochain signal
 
-- Moyenne 10 jours : **82 $** · Moyenne 30 jours : **91 $** (la moyenne courte est 9,5 % en dessous de la longue)
+- Moyenne 10 jours : **82 $** · Moyenne 30 jours : **90 $** (la moyenne courte est 8,9 % en dessous de la longue)
 - Filtre de fond : le prix doit aussi être au-dessus de sa moyenne 100 jours (**127 $**). En ce moment, il est **en dessous**.
 - Un signal d'achat dès ce soir est **impossible** : il faudra plusieurs jours de hausse pour que la moyenne 10 jours remonte au-dessus de la moyenne 30 jours et que le prix repasse au-dessus de sa moyenne 100 jours.
 
@@ -36,6 +36,7 @@ Aucune transaction pour l'instant.
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 21 déc. 22 h 49 | 83,41 $ | Hors position | 200,00 $ |
 | 21 déc. 17 h 57 | 83,45 $ | Hors position | 200,00 $ |
 | 21 déc. 11 h 03 | 83,03 $ | Hors position | 200,00 $ |
 | 21 déc. 1 h 10 | 85,28 $ | Hors position | 200,00 $ |
@@ -43,7 +44,6 @@ Aucune transaction pour l'instant.
 | 20 déc. 15 h 41 | 87,45 $ | Hors position | 200,00 $ |
 | 20 déc. 12 h 11 | 87,19 $ | Hors position | 200,00 $ |
 | 20 déc. 7 h 00 | 86,90 $ | Hors position | 200,00 $ |
-| 20 déc. 1 h 06 | 85,93 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
