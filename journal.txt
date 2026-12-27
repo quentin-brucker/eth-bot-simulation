@@ -1480,3 +1480,17 @@ Tableau de bord mis à jour : valeur 200.00, prix 2263.08, 123 réveils enregist
 [2026-12-26 18:34:47] Mode PAPER | SOL/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
 [2026-12-26 18:34:49] Prix 86.19 | moyennes 84.72/88.53 | hors position | valeur 200.00
 Tableau de bord mis à jour : valeur 200.00, prix 86.19, 123 réveils enregistrés.
+=== ETH, bot actuel ===
+[2026-12-26 21:48:30] Mode PAPER | ETH/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-26 21:48:32] Nouveau signal : ACHAT (moyenne rapide 2207.11 / lente 2169.64)
+[2026-12-26 21:48:32] ACHAT : 0.087927 à 2268.70 (frais 0.52)
+[2026-12-26 21:48:32] Prix 2267.57 | moyennes 2207.11/2169.64 | EN POSITION | valeur 199.38
+Tableau de bord mis à jour : valeur 199.38, prix 2267.57, 125 réveils enregistrés.
+=== ETH avec filtre de fond ===
+[2026-12-26 21:48:34] Mode PAPER | ETH/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-26 21:48:36] Prix 2267.57 | moyennes 2207.11/2169.64 | hors position | valeur 200.00
+Tableau de bord mis à jour : valeur 200.00, prix 2267.57, 124 réveils enregistrés.
+=== SOL avec filtre de fond ===
+[2026-12-26 21:48:38] Mode PAPER | SOL/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-26 21:48:41] Prix 85.51 | moyennes 85.48/88.03 | hors position | valeur 200.00
+Tableau de bord mis à jour : valeur 200.00, prix 85.51, 124 réveils enregistrés.
