@@ -1506,3 +1506,15 @@ Tableau de bord mis à jour : valeur 200.00, prix 2288.91, 125 réveils enregist
 [2026-12-27 05:03:01] Mode PAPER | SOL/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
 [2026-12-27 05:03:03] Prix 86.70 | moyennes 85.48/88.03 | hors position | valeur 200.00
 Tableau de bord mis à jour : valeur 200.00, prix 86.70, 125 réveils enregistrés.
+=== ETH, bot actuel ===
+[2026-12-27 11:54:19] Mode PAPER | ETH/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-27 11:54:21] Prix 2290.88 | moyennes 2207.11/2169.64 | EN POSITION | valeur 201.43
+Tableau de bord mis à jour : valeur 201.43, prix 2290.88, 127 réveils enregistrés.
+=== ETH avec filtre de fond ===
+[2026-12-27 11:54:24] Mode PAPER | ETH/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-27 11:54:26] Prix 2290.88 | moyennes 2207.11/2169.64 | hors position | valeur 200.00
+Tableau de bord mis à jour : valeur 200.00, prix 2290.88, 126 réveils enregistrés.
+=== SOL avec filtre de fond ===
+[2026-12-27 11:54:28] Mode PAPER | SOL/CAD | bougies 1d | frais maker 0.16 % / taker 0.26 %
+[2026-12-27 11:54:30] Prix 86.98 | moyennes 85.48/88.03 | hors position | valeur 200.00
+Tableau de bord mis à jour : valeur 200.00, prix 86.98, 126 réveils enregistrés.
