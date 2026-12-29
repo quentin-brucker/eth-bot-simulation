@@ -2,22 +2,22 @@
 
 La stratégie de départ : croisement des moyennes 10 et 30 jours.
 
-Mis à jour le **28 déc. 2026 à 14 h 57** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
+Mis à jour le **28 déc. 2026 à 21 h 53** (heure de Montréal). Le bot se réveille environ toutes les 30 minutes ; GitHub a souvent du retard.
 
 | | |
 |---|---|
 | Statut | 🟢 **En position** (le bot détient du ETH) |
-| Valeur du bot | **195,59 $** (−2,2 % depuis le départ) |
-| Si tu avais acheté et gardé | 171,52 $ (−14,2 %) |
-| Prix ETH/CAD | 2 224,40 $ |
+| Valeur du bot | **198,46 $** (−0,8 % depuis le départ) |
+| Si tu avais acheté et gardé | 174,04 $ (−13,0 %) |
+| Prix ETH/CAD | 2 257,13 $ |
 | Transactions | 1 · frais payés : 0,52 $ |
 
 ## Prochain signal
 
-- Moyenne 10 jours : **2 226 $** · Moyenne 30 jours : **2 166 $** (la moyenne courte est 2,8 % au-dessus de la longue)
-- Acheté à **2 269 $**. Gain latent : −2,0 %.
-- **Stop-loss** : vente immédiate si le prix descend sous **2 087 $** (−6,2 % par rapport à maintenant).
-- **Signal de vente** à la clôture de ce soir (19 h) si le prix finit la journée sous **1 211 $**.
+- Moyenne 10 jours : **2 233 $** · Moyenne 30 jours : **2 163 $** (la moyenne courte est 3,2 % au-dessus de la longue)
+- Acheté à **2 269 $**. Gain latent : −0,5 %.
+- **Stop-loss** : vente immédiate si le prix descend sous **2 087 $** (−7,5 % par rapport à maintenant).
+- **Signal de vente** à la clôture de ce soir (19 h) si le prix finit la journée sous **1 168 $**.
 
 Les moyennes ne changent qu'une fois par jour, à la clôture de la bougie quotidienne. Entre-temps, seul le prix bouge.
 
@@ -39,6 +39,7 @@ Les moyennes ne changent qu'une fois par jour, à la clôture de la bougie quoti
 
 | Heure | Prix | Position | Valeur |
 |---|---|---|---|
+| 28 déc. 21 h 53 | 2 257,13 $ | En position | 198,46 $ |
 | 28 déc. 14 h 57 | 2 224,40 $ | En position | 195,59 $ |
 | 28 déc. 3 h 49 | 2 201,16 $ | En position | 193,54 $ |
 | 27 déc. 20 h 35 | 2 245,55 $ | En position | 197,45 $ |
@@ -46,7 +47,6 @@ Les moyennes ne changent qu'une fois par jour, à la clôture de la bougie quoti
 | 27 déc. 11 h 54 | 2 290,88 $ | En position | 201,43 $ |
 | 27 déc. 5 h 02 | 2 288,91 $ | En position | 201,26 $ |
 | 26 déc. 21 h 48 | 2 267,57 $ | En position | 199,38 $ |
-| 26 déc. 18 h 34 | 2 263,08 $ | Hors position | 200,00 $ |
 
 ---
 Simulation avec 200 $ fictifs, frais de 0,26 % par transaction inclus. Ce n'est pas un conseil financier. Instructions : [LISEZ-MOI.md](../LISEZ-MOI.md) · [Retour au résumé](../README.md)
