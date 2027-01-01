@@ -1,10 +1,10 @@
 {
   "cash": -2.842170943040401e-14,
   "eth": 0.08792745435205232,
-  "last_bar_ts": 1798588800000,
+  "last_bar_ts": 1798675200000,
   "target_long": true,
   "armed": true,
-  "bars_since_exit": 1045,
+  "bars_since_exit": 1046,
   "entry": 2268.703785,
   "start_equity": 200.0,
   "halted": false,
